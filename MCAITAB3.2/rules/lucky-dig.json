@@ -1,0 +1,29 @@
+[
+  {
+    "id": "srv_diamond_stone",
+    "name": "钻石微光",
+    "on": "block:break",
+    "when": { "block": ["stone", "deepslate", "cobblestone"], "chance": 0.015 },
+    "do": [
+      { "type": "give", "item": "diamond", "count": 1 },
+      { "type": "toast", "text": "💎 一闪而过的钻石！" }
+    ]
+  },
+  {
+    "id": "srv_copper_bonus",
+    "name": "铜矿好运",
+    "on": "block:break",
+    "when": { "block": ["copper_ore", "deepslate_copper_ore"], "chance": 0.35 },
+    "do": [ { "type": "give", "item": "copper_ingot", "count": 1 } ]
+  },
+  {
+    "id": "srv_deepslate_iron",
+    "name": "深板岩开采",
+    "on": "block:break",
+    "when": { "block": ["deepslate"], "chance": 0.1 },
+    "do": [
+      { "type": "give", "item": "iron_ingot", "count": 1 },
+      { "type": "toast", "text": "⛏️ 深板岩里藏着一块铁" }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "srv_hunter_skeleton",
+    "name": "猎魔人（骷髅）",
+    "on": "entity:death",
+    "when": { "entity": ["skeleton", "bogged"], "chance": 0.35 },
+    "do": [
+      { "type": "give", "item": "iron_ingot", "count": 1 },
+      { "type": "toast", "text": "🏹 猎魔人的战利品" }
+    ]
+  },
+  {
+    "id": "srv_hunter_zombie",
+    "name": "僵尸的私房钱",
+    "on": "entity:death",
+    "when": { "entity": ["zombie"], "chance": 0.25 },
+    "do": [ { "type": "give", "item": "gold_nugget", "count": 2 } ]
+  }
+]

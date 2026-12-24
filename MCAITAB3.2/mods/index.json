@@ -1,0 +1,16 @@
+[
+  {
+    "id": "online",
+    "name": "联机模块",
+    "file": "online.js",
+    "type": "js",
+    "description": "同服务器玩家位置/头像标记/聊天/方块改动同步，以及世界快照上传与载入。"
+  },
+  {
+    "id": "server-tools",
+    "name": "服务器工具包（示例）",
+    "file": "server-tools.js",
+    "type": "js",
+    "description": "示例服务器插件：/serverinfo、/mod server-tools greet、/mod server-tools find <方块>。"
+  }
+]

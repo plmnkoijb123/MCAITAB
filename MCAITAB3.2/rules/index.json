@@ -1,0 +1,14 @@
+[
+  {
+    "id": "lucky-dig",
+    "name": "幸运挖掘",
+    "file": "lucky-dig.json",
+    "description": "挖石头/深板岩/铜矿时偶尔获得额外矿物。"
+  },
+  {
+    "id": "monster-hunter",
+    "name": "猎魔人",
+    "file": "monster-hunter.json",
+    "description": "击杀骷髅/僵尸时额外掉落战利品。"
+  }
+]
