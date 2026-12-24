@@ -4,7 +4,7 @@
 当前主文件：`MCAITAB-3.2方块大更新.html`（由 `source/` 通过 `.dev/build.mjs` 构建）。
 `MCAITAB-2.0.html` 是之前的成品，未作修改。
 
-- **许可：项目 All Rights Reserved（保留所有权利）；普通模式 Demo 另有有限的试玩许可，见 `DEMO-LICENSE.md`。** 项目主许可见 `LICENSE`；Three.js、PointerLockControls、simplex-noise 等第三方组件仍适用各自的原始许可，详见 `THIRD_PARTY_NOTICES.md`。
+- **许可：项目 All Rights Reserved（保留所有权利）；普通模式 Demo 与正式版各有有限的试玩许可，分别见 `DEMO-LICENSE.md` 与 `TRIAL-LICENSE.md`。** 项目主许可见 `LICENSE`；Three.js、PointerLockControls、simplex-noise 等第三方组件仍适用各自的原始许可，详见 `THIRD_PARTY_NOTICES.md`。
 - **完全离线、完全内置**：Three.js、PointerLockControls、simplex-noise、UI 与内置程序化音乐都打进 HTML；运行时不从 CDN 加载任何东西。背景音乐是内置的原创 WebAudio 合成配乐，不再使用外部 MP3。
 - **整页加密与更强保护**：当前构建会先把完整 HTML（含 CSS、UI、全部游戏 JS、Three.js 与内置音乐）用 esbuild 压缩后整页加密，再输出一个只有最小解密加载器的 HTML；解密后的游戏脚本通过函数作用域执行，不再作为 `<script>` 节点放入 DOM，避免直接在 F12 元素面板里查看游戏源码。**注意：浏览器端必须能自行解密和运行，所以不存在“绝对无法破解”的客户端加密；这里做的是整页加密、代码压缩、密钥掩码与不落 DOM 的强化保护。**
 - **方块引擎自研重写**：方块放置/目标选择完全改为体素 DDA 逐格步进 + 候选格形状精确射线，不再依赖渲染网格来做方块交互；方块渲染层改为按区块/类型的自适应容量实例批次（按实际数量增长、只重建变更类型），移除了旧的固定上限 `InstancedMesh` 预分配与旧射线查找逻辑。Three.js 实例批处理本身仍作为底层图形 API 使用。
