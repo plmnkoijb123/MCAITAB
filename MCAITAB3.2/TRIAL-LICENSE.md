@@ -4,7 +4,7 @@
 
 本许可仅适用于官方发布的正式版程序 `MCAITAB-3.2方块大更新.html` 及其官方完整分发版中的正式版内容（“正式版”）。官方普通模式 Demo 适用 `DEMO-LICENSE.md`。项目源代码、开发者工具及其他未在本许可中明确授权的资料仍适用 `LICENSE` 中的 All Rights Reserved 条款。
 
-Copyright (c) 2026 Green_LeavesS.
+Copyright (c) 2026 Green_LeavesS,plmnkoijb123.
 
 ## 1. 有限许可
 
