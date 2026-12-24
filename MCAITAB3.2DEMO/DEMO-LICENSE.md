@@ -4,7 +4,7 @@
 
 本许可仅适用于官方发布的 `MCAITAB-3.2普通模式Demo.html` 及其官方 Demo 分发包（“Demo”）。项目主程序、正式版/完整版、源代码、开发者工具及其他资料仍适用 `LICENSE` 中的 All Rights Reserved 条款。
 
-Copyright (c) 2026 Green_LeavesS.
+Copyright (c) 2026 Green_LeavesS,plmnkoijb123.
 
 ## 1. 有限许可
 
